@@ -1,0 +1,81 @@
+<svg width="96" height="96" xmlns="http://www.w3.org/2000/svg">
+  <!-- KARE 1: Sol Üst (0,0) - Duruş -->
+  <g id="frame1">
+    <!-- Gövde -->
+    <rect x="16" y="20" width="16" height="20" fill="#FF6B6B" rx="2"/>
+    <!-- Kafa -->
+    <circle cx="24" cy="14" r="8" fill="#FFD93D"/>
+    <!-- Gözler -->
+    <circle cx="21" cy="13" r="1.5" fill="#000"/>
+    <circle cx="27" cy="13" r="1.5" fill="#000"/>
+    <!-- Ağız -->
+    <path d="M 21 16 Q 24 18 27 16" stroke="#000" stroke-width="1" fill="none"/>
+    <!-- Kollar -->
+    <rect x="10" y="24" width="6" height="12" fill="#FFD93D" rx="2"/>
+    <rect x="32" y="24" width="6" height="12" fill="#FFD93D" rx="2"/>
+    <!-- Bacaklar -->
+    <rect x="18" y="40" width="5" height="8" fill="#4ECDC4" rx="1"/>
+    <rect x="25" y="40" width="5" height="8" fill="#4ECDC4" rx="1"/>
+  </g>
+  
+  <!-- KARE 2: Sağ Üst (48,0) - Yürüme 1 -->
+  <g id="frame2" transform="translate(48,0)">
+    <!-- Gövde -->
+    <rect x="16" y="20" width="16" height="20" fill="#FF6B6B" rx="2"/>
+    <!-- Kafa -->
+    <circle cx="24" cy="14" r="8" fill="#FFD93D"/>
+    <!-- Gözler -->
+    <circle cx="21" cy="13" r="1.5" fill="#000"/>
+    <circle cx="27" cy="13" r="1.5" fill="#000"/>
+    <!-- Ağız -->
+    <path d="M 21 16 Q 24 17 27 16" stroke="#000" stroke-width="1" fill="none"/>
+    <!-- Kollar - Hareket -->
+    <rect x="10" y="22" width="6" height="12" fill="#FFD93D" rx="2" transform="rotate(-20 13 28)"/>
+    <rect x="32" y="26" width="6" height="12" fill="#FFD93D" rx="2" transform="rotate(20 35 32)"/>
+    <!-- Bacaklar - Hareket -->
+    <rect x="18" y="40" width="5" height="8" fill="#4ECDC4" rx="1" transform="rotate(15 20.5 44)"/>
+    <rect x="25" y="40" width="5" height="8" fill="#4ECDC4" rx="1" transform="rotate(-15 27.5 44)"/>
+  </g>
+  
+  <!-- KARE 3: Sol Alt (0,48) - Duruş 2 -->
+  <g id="frame3" transform="translate(0,48)">
+    <!-- Gövde -->
+    <rect x="16" y="20" width="16" height="20" fill="#FF6B6B" rx="2"/>
+    <!-- Kafa -->
+    <circle cx="24" cy="14" r="8" fill="#FFD93D"/>
+    <!-- Gözler -->
+    <circle cx="21" cy="13" r="1.5" fill="#000"/>
+    <circle cx="27" cy="13" r="1.5" fill="#000"/>
+    <!-- Ağız - Gülümseme -->
+    <path d="M 21 15 Q 24 17.5 27 15" stroke="#000" stroke-width="1" fill="none"/>
+    <!-- Kollar -->
+    <rect x="10" y="25" width="6" height="12" fill="#FFD93D" rx="2"/>
+    <rect x="32" y="25" width="6" height="12" fill="#FFD93D" rx="2"/>
+    <!-- Bacaklar - Hafif açık -->
+    <rect x="17" y="40" width="5" height="8" fill="#4ECDC4" rx="1"/>
+    <rect x="26" y="40" width="5" height="8" fill="#4ECDC4" rx="1"/>
+  </g>
+  
+  <!-- KARE 4: Sağ Alt (48,48) - Yürüme 2 -->
+  <g id="frame4" transform="translate(48,48)">
+    <!-- Gövde -->
+    <rect x="16" y="20" width="16" height="20" fill="#FF6B6B" rx="2"/>
+    <!-- Kafa - Hafif eğik -->
+    <circle cx="24" cy="14" r="8" fill="#FFD93D"/>
+    <!-- Gözler -->
+    <circle cx="21" cy="13" r="1.5" fill="#000"/>
+    <circle cx="27" cy="13" r="1.5" fill="#000"/>
+    <!-- Ağız -->
+    <path d="M 21 16 Q 24 18 27 16" stroke="#000" stroke-width="1" fill="none"/>
+    <!-- Kollar - Ters hareket -->
+    <rect x="10" y="26" width="6" height="12" fill="#FFD93D" rx="2" transform="rotate(20 13 32)"/>
+    <rect x="32" y="22" width="6" height="12" fill="#FFD93D" rx="2" transform="rotate(-20 35 28)"/>
+    <!-- Bacaklar - Ters hareket -->
+    <rect x="18" y="40" width="5" height="8" fill="#4ECDC4" rx="1" transform="rotate(-15 20.5 44)"/>
+    <rect x="25" y="40" width="5" height="8" fill="#4ECDC4" rx="1" transform="rotate(15 27.5 44)"/>
+  </g>
+  
+  <!-- Grid çizgileri (referans için - isterseniz kaldırabilirsiniz) -->
+  <line x1="48" y1="0" x2="48" y2="96" stroke="#999" stroke-width="0.5" stroke-dasharray="2,2"/>
+  <line x1="0" y1="48" x2="96" y2="48" stroke="#999" stroke-width="0.5" stroke-dasharray="2,2"/>
+</svg>
